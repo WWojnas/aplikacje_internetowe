@@ -1,4 +1,5 @@
 *.docx*
 *.pdf
 *.zip
+*api*
 /ai1-master

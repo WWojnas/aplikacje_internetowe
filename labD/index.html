@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/style.css" rel="stylesheet">
+    <title>LAB-D</title>
+</head>
+    <body>
+        
+        <div class="search">
+            <div>
+                <h1> Pogodynka </h1>
+            </div>
+            <div class="search-field">
+                <div class="search-field-input">
+                    <label> Wpisz miasto: </label>
+                    <input type="text" maxlength="60" id="search-bar" name="search-bar">  
+                </div>
+                <div class="search-field-input">
+                    <input type="button" value="Sprawdź pogodę" onclick="getWeather()">
+                    <input type="button" value="test" onclick="showWeather(null,null,true)">
+                </div>
+            </div>
+        </div>
+        <div id="current-weather">
+
+        </div>
+        <div id="forecast">
+            
+        </div>
+    </body>
+    <script src="js/mock.js"></script>
+    <script src="js/api.js"> </script>
+    <script src="js/script.js"></script>
+</html>
