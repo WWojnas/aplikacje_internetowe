@@ -3,3 +3,4 @@
 *.zip
 *api*
 /ai1-master
+*/node_modules
