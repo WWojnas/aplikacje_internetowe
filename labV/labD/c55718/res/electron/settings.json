@@ -1,0 +1,14 @@
+{
+  "browserWindow": {
+    "autoHideMenuBar": true,
+    "menuBarVisible": false,
+    "resizable": false,
+    "win.menuBarVisible": false,
+    "win.autoHideMenuBar": true
+  },
+  "electron": {
+    "menu": null,
+    "win.autoHideMenuBar": true,
+    "win.menuBarVisible": false
+  }
+}
